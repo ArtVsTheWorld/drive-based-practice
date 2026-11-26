@@ -1,7 +1,5 @@
 # **November 17 Update**
 
-## **Update 1**
-
 **Game Update Compatibility**
 - Restored the Practice pause-menu mode switch and support for **Drive Practice** and **Scrimmage** after the November 17 game update.
 - Updated the supported Dynasty Extensions controller handoff for the new game build. Default Practice is still available from the same menu.
@@ -20,7 +18,6 @@ Changes since public release 0.8.21.
 - The included guide shows how to switch modes, finish a return, read the scoreboard and start another drive while keeping your totals. Both main-menu Practice and offline Dynasty practice are supported.
 
 Download the standalone ZIP, close MMC and the game, and copy **ExpandedPractice.dll** into MMCâ€™s **Plugins** folder. The ZIP includes a full feature list and an illustrated player guide.
-
 
 ---
 
