@@ -1,4 +1,14 @@
-# Ace’s Expanded Practice 0.8.26
+# Ace’s Expanded Practice 0.8.46
+
+FB MM native Game DLL edition. Install through Game DLLs; see README.txt.
+
+## Dynasty mini-games and preseason
+
+The pre-launch Dynasty Practice Type menu includes Pass Skeleton and Rushing Attack beside the native choices. These drills use the Dynasty roster and player ratings, with native drill scoring and controls. Free Practice remains available through supported preseason weeks, including verified Dynasty Extensions extra preseason weeks and returning to the hub. The unfinished expanded 7-on-7 setup is not included.
+
+## Seasonal practice lighting
+
+New Dynasty practice launches use noon or 3:30 PM equally before the first Sunday in November, then 6 PM from that Sunday. Conference championship week takes priority: 8 PM through the remainder of that season, including January postseason play. The Dynasty calendar is used, not the PC date. Without verified calendar context, including main-menu practice, the weights are 30% noon, 30% 3:30 PM, 30% 6 PM and 10% 8 PM. Each launch keeps its time through reps and restarts. Normal game kickoff times are unchanged.
 
 ## Choose how to practice
 
@@ -34,4 +44,4 @@ After a score in Scrimmage, the next drive starts at the 25. After an ordinary t
 
 Open **Pause > Stats** in either drive mode. Each team has totals for practice plays, net offensive yards, first downs and offensive touchdowns. The defense also gets interceptions, fumble recoveries, stops on downs, return touchdowns, defensive points and safeties. Practice totals belong to this session.
 
-This mod works on its own. It can share the supported Dynasty Extensions pregame controller screen. Other versions or changed controller screens need their own check. The module waits outside supported practice. Online games and ordinary matches use their normal controls. Defensive play selection does not show the opponent's offensive personnel. See **ExpandedPractice-Player-Guide.pdf** in the ZIP for pictures and help.
+This mod works on its own. It can share the supported Dynasty Extensions pregame controller screen. Other versions or changed controller screens need their own check. The module waits outside supported practice. Online games and ordinary matches use their normal controls. Defensive play selection does not show the opponent's offensive personnel.

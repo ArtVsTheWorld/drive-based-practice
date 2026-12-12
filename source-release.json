@@ -1,13 +1,13 @@
 {
-  "format": 2,
-  "version": "0.8.26",
+  "version": "0.8.46",
+  "tag": "fbmm-v0.8.46",
   "repository": "ArtVsTheWorld/DynastyCOT",
-  "revision": "ae9910561de6e6c327fb6051926e8a3087f7b242",
+  "revision": "c04a88407aa86f8b2014a3bd84811d2df0366c2d",
   "modulePath": "Modules/DrivePractice",
-  "archive": "ExpandedPractice-0.8.26.zip",
-  "archiveSha256": "56a2e59bb353df8704fd264706bd982c84169278c8e8596e47854f1bdddb5be6",
-  "dllSha256": "094c8eb3c4a93acb8dd276c3d35f9cabae4632e02c39ae8a50307e6a300d0372",
-  "playerGuideSha256": "ee6e5bff53b4f970ec422ba1c100f15e80144001404aecd9958b5b6fddd4e269",
-  "fourFileZip": true,
-  "publicBaseline": "0.8.24"
+  "distribution": "FB MM Game DLL",
+  "archive": "ExpandedPractice-0.8.46-FBMM.zip",
+  "archiveSha256": "4c566fd15a2664ae243c9215cde89c04ec52d1df1aa1982cddd13bec40240095",
+  "dllSha256": "40f847fe5e5c43e0dabaef131323c8aae81bb9aca9bde686c7b640f40491dded",
+  "publicBaseline": "0.8.26",
+  "verification": "ExpandedPractice-0.8.46-verification.json"
 }
